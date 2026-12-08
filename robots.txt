@@ -1,0 +1,14 @@
+# Everyone is welcome, AI crawlers included.
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://vojtace-tink.github.io/sitemap.xml

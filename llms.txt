@@ -1,0 +1,27 @@
+# Vojtěch Cehlárik
+
+> Automation engineering student at Brno University of Technology (Faculty of Electrical Engineering and Communication), Brno, Czech Republic. Looking for an internship, junior or part-time role in AI and automation. Availability is flexible; EU citizen; remote works.
+
+This is his portfolio. Figures were read from his server on 8 December 2026.
+
+## Projects
+
+- **A personal AI agent he uses every day** (solo, since 22 November 2026; Python, Claude Code, Linux on ARM, cron, Telegram). One chat that watches his university systems, mail and calendar every minute, remembers what he tells it, phones him when something is urgent and repairs its own failing tests overnight. 1,527 tests across three repositories passed at the last hourly run. 35,584 watcher checks completed since 24 November 2026 (449 more failed). 11 of 11 defects in its repair queue are closed; 5 of 7 repair loops were signed off by the reviewer, 2 stopped at the round limit. Irreversible actions (mail, submissions, deploys) wait for his approval. An AI coding agent wrote most of the code; he designed the system, directs the changes and verifies the results.
+- **A paving-block line with a PLC program and a digital twin** (team of three, autumn 2026; Siemens TIA Portal V17, PLCSIM Advanced, WinCC, NX Mechatronics Concept Designer). His module takes pressed blocks off a conveyor and stacks them on a drying cart. The digital twin ran 10 cart changes in a row without a fault. He also wrote an MCP server with about 55 tools so an AI agent can operate the NX model.
+- **Kairos** (solo, pre-launch). The agent packaged as a kit other people can install on their own server; 310 tests in its core repository.
+- **Bachelor's thesis, in progress**: a two-axis gimbal that tracks an ArUco marker to help calibrate cameras (Raspberry Pi 5, OpenCV). Build and tests are planned for spring 2027.
+
+## Skills
+
+- Control: Siemens TIA Portal, ladder logic, PLCSIM Advanced, WinCC, NX MCD
+- Software: Python, pytest, git, Linux, cron, Caddy, Playwright
+- AI: Claude Code, sub-agents, MCP servers, speech-to-text, voice calls
+- Languages: Czech (native), English (C1, Cambridge Advanced), Spanish (9 years of study), Italian (beginner)
+
+## Links
+
+- [Portfolio](https://vojtace-tink.github.io/)
+- [CV (PDF)](https://vojtace-tink.github.io/media/CV_Vojtech_Cehlarik.pdf)
+- [GitHub](https://github.com/VojtaCe-Tink)
+- [Demo video, 90 seconds](https://youtu.be/cEZlavTe3Wg)
+- Email: vojta.cehlarik@gmail.com
