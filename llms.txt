@@ -6,10 +6,14 @@ This is his portfolio. Figures were read from his server on 8 December 2026.
 
 ## Projects
 
-- **A personal AI agent he uses every day** (solo, since 22 November 2026; Python, Claude Code, Linux on ARM, cron, Telegram). One chat that watches his university systems, mail and calendar every minute, remembers what he tells it, phones him when something is urgent and repairs its own failing tests overnight. 1,527 tests across three repositories passed at the last hourly run. 35,584 watcher checks completed since 24 November 2026 (449 more failed). Irreversible actions (mail, submissions, deploys) wait for his approval. An AI coding agent wrote most of the code; he designed the system, directs the changes and verifies the results.
-- **An AI agent driving a factory digital twin** (team of three, autumn 2026; NX Mechatronics Concept Designer, MCP, Siemens TIA Portal V17, PLCSIM Advanced, WinCC). He wrote an MCP server with about 55 tools so an AI agent can operate the NX model of a paving-block line. His module takes pressed blocks off a conveyor and stacks them on a drying cart; its control program ran 10 cart changes in a row on the digital twin without a fault.
+- **A personal AI agent he uses every day** (solo, since 22 November 2026; Python, Claude Code, Linux on ARM, cron, Telegram). One chat that watches his university systems, mail and calendar every minute, remembers what he tells it, phones him when something is urgent and opens repair branches overnight that he reviews. Started 22 November 2026, built in under three weeks and in daily use since. 1,527 tests across three repositories passed at the last hourly run. 35,584 watcher checks completed since 24 November 2026 (449 more failed). Irreversible actions (mail, submissions, deploys) wait for his approval. An AI coding agent wrote most of the code; he designed the system, directs the changes and verifies the results. It also controls his smart home over eWeLink (lights, appliances, the PC power relay), always after his approval. Public architecture write-up: https://github.com/VojtaCe-Tink/hub-architecture
+- **An AI agent driving a factory digital twin** (team of three, autumn 2026; MCP server for an AI agent, NX Mechatronics Concept Designer). He wrote an MCP server with about 55 tools so an AI agent can operate the NX model of a paving-block line. His module takes pressed blocks off a conveyor and stacks them on a drying cart; its control program ran 10 cart changes in a row on the digital twin without a fault.
 - **Kairos** (solo, pre-launch). The agent packaged as a kit other people can install on their own server; 310 tests in its core repository.
 - **Bachelor's thesis, in progress**: a two-axis gimbal that tracks an ArUco marker to help calibrate cameras (Raspberry Pi 5, OpenCV). The rig is assembled; software and tests are planned for spring 2027.
+
+## Experience
+
+- **Manager at McDonald's**, Havířov and Brno (crew member from May 2022, manager since August 2023): crew member to manager in 15 months; leads shifts and a team, trains new crew and gives crew members feedback and reviews; calm under pressure at rush hour; automated the Employee of the Month nomination with Google Apps Script.
 
 ## Skills
 
@@ -25,6 +29,7 @@ This is his portfolio. Figures were read from his server on 8 December 2026.
 - [Portfolio](https://vojtace-tink.github.io/)
 - [CV (PDF)](https://vojtace-tink.github.io/media/CV_Vojtech_Cehlarik.pdf)
 - [GitHub](https://github.com/VojtaCe-Tink)
+- [hub-architecture, public write-up of the agent's architecture](https://github.com/VojtaCe-Tink/hub-architecture)
 - [LinkedIn](https://www.linkedin.com/in/vojt%C4%9Bch-cehl%C3%A1rik-5a7a83339)
 - [Demo video, 90 seconds](https://youtu.be/BRHKnf70jbI)
 - Email: vojta.cehlarik@gmail.com
