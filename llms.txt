@@ -14,7 +14,9 @@ This is his portfolio. Figures were read from his server on 8 December 2026.
 ## Skills
 
 - AI: Claude Code, sub-agents, MCP servers, speech-to-text, voice calls
-- Software: Python, pytest, git, Linux, cron, Caddy, Playwright
+- Software: Python, pytest, C, Bash, git, Linux, cron, Caddy, Playwright, MATLAB
+- Hardware: Arduino, ESP32, Raspberry Pi, VHDL, Fusion 360, 3D printing
+- Vision: OpenCV, ArUco, pose estimation, Kalman filtering (thesis, in progress)
 - Automation: NX MCD digital twins, Siemens TIA Portal, WinCC
 - Languages: Czech (native), English (C1, Cambridge Advanced), Spanish (9 years of study), Italian (beginner)
 
